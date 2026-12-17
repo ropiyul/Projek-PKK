@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Berita, program kerja, dan transparansi keuangan PKK Desa Cisantana, Kuningan.">
+  <title>Berita &amp; Informasi - PKK Desa Cisantana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Beranda PKK Cisantana">
+        <span class="brand-emblem"><i class="fa-solid fa-seedling"></i></span>
+        <span class="brand-text">
+          <strong>PKK Cisantana</strong>
+          <small>Desa Cisantana &middot; Kuningan</small>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link" href="index.html#beranda">Beranda</a></li>
+        <li><a class="nav-link" href="index.html#program">Program</a></li>
+        <li><a class="nav-link" href="index.html#kegiatan">Kegiatan</a></li>
+        <li><a class="nav-link active" href="berita.html">Berita</a></li>
+        <li><a class="nav-link nav-admin" href="admin.html"><i class="fa-solid fa-lock"></i> Admin</a></li>
+        <li><a class="nav-link nav-cta" href="index.html#kontak">Hubungi Kami</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <p class="eyebrow"><span class="eyebrow-line"></span>Informasi PKK</p>
+      <h1 class="section-title">Berita &amp; <span class="text-accent">Informasi</span></h1>
+      <p class="section-lead">Berita terkini, program kerja, dan transparansi keuangan PKK Desa Cisantana.</p>
+    </div>
+  </header>
+
+  <section class="section section-berita">
+    <div class="container">
+      <div class="section-head-row reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>Publikasi</p>
+          <h2 class="section-title" style="font-size:clamp(1.6rem,3.5vw,2.2rem)">Semua <span class="text-accent">Postingan</span></h2>
+        </div>
+        <div class="kegiatan-filter" id="beritaFilter">
+          <button class="filter-btn active" data-filter="semua">Semua</button>
+          <button class="filter-btn" data-filter="berita">Berita</button>
+          <button class="filter-btn" data-filter="program-kerja">Program Kerja</button>
+          <button class="filter-btn" data-filter="transparansi">Transparansi Keuangan</button>
+        </div>
+      </div>
+
+      <div class="berita-grid" id="beritaGrid"></div>
+      <div class="kegiatan-empty" id="beritaEmpty" style="display:none;">
+        <i class="fa-regular fa-newspaper"></i>
+        <p>Belum ada postingan untuk kategori ini.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-transparansi" id="transparansi">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span>Transparansi</p>
+        <h2 class="section-title">Transparansi <span class="text-accent">Keuangan</span></h2>
+        <p class="section-lead">Laporan pemasukan dan pengeluaran PKK Desa Cisantana yang dikelola secara terbuka.</p>
+      </div>
+      <div class="transparansi-summary reveal">
+        <div class="summary-card summary-in">
+          <span class="summary-label"><i class="fa-solid fa-arrow-down"></i> Total Pemasukan</span>
+          <strong class="summary-value" id="totalMasuk">Rp 0</strong>
+        </div>
+        <div class="summary-card summary-out">
+          <span class="summary-label"><i class="fa-solid fa-arrow-up"></i> Total Pengeluaran</span>
+          <strong class="summary-value" id="totalKeluar">Rp 0</strong>
+        </div>
+        <div class="summary-card summary-balance">
+          <span class="summary-label"><i class="fa-solid fa-wallet"></i> Saldo</span>
+          <strong class="summary-value" id="totalSaldo">Rp 0</strong>
+        </div>
+      </div>
+      <div class="table-wrap reveal">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Tanggal</th>
+              <th>Uraian</th>
+              <th>Jenis</th>
+              <th>Jumlah</th>
+              <th>Keterangan</th>
+            </tr>
+          </thead>
+          <tbody id="tabelKeuanganBody">
+            <tr><td colspan="5" class="table-empty">Memuat data...</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="struktur-note reveal" style="margin-top:14px;"><i class="fa-solid fa-circle-info"></i> Data keuangan dikelola melalui Google Spreadsheet (sheet <code>Keuangan</code>).</p>
+    </div>
+  </section>
+
+  <section class="section section-ig" id="instagram">
+    <div class="container">
+      <div class="section-head-row reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>Instagram</p>
+          <h2 class="section-title">Ikuti Kami di <span class="text-accent">Instagram</span></h2>
+          <p class="section-lead">Postingan Instagram PKK Cisantana. Tampilkan feed otomatis lewat embed widget atau sinkronisasi ke Google Sheets.</p>
+        </div>
+        <a class="btn btn-primary" id="igProfileLink" href="https://www.instagram.com/pkk.cisantana" target="_blank" rel="noopener">
+          <i class="fa-brands fa-instagram"></i> Kunjungi Instagram
+        </a>
+      </div>
+      <div class="ig-embed-wrap reveal" id="igEmbedWrap">
+        <div class="ig-placeholder" id="igPlaceholder">
+          <div class="ig-placeholder-icon"><i class="fa-brands fa-instagram"></i></div>
+          <h3>Feed Instagram PKK Cisantana</h3>
+          <p>Untuk menampilkan postingan IG otomatis di sini, tempel kode embed dari <strong>LightWidget</strong> / <strong>SnapWidget</strong> ke elemen <code>#igEmbedWrap</code> di <code>berita.html</code>, atau isi <code>CONFIG.IG_EMBED_URL</code> di <code>berita.js</code>.</p>
+          <p class="ig-placeholder-note"><i class="fa-solid fa-bolt"></i> Otomatisasi: hubungkan Instagram ke Google Sheet (Zapier/Make) agar posting baru masuk ke sheet <code>Berita</code> dan tampil otomatis di website ini.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark">
+          <span class="brand-emblem"><i class="fa-solid fa-seedling"></i></span>
+          <div>
+            <strong>PKK Desa Cisantana</strong>
+            <p>Kec. Cigugur, Kab. Kuningan, Jawa Barat</p>
+          </div>
+        </div>
+        <p class="footer-tagline">Bersama memberdayakan keluarga untuk desa yang sejahtera, sehat, dan mandiri.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Tautan</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="berita.html">Berita</a></li>
+          <li><a href="index.html#program">Program</a></li>
+          <li><a href="admin.html">Admin</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Informasi</h4>
+        <ul>
+          <li><a href="berita.html">Berita</a></li>
+          <li><a href="berita.html#transparansi">Transparansi Keuangan</a></li>
+          <li><a href="berita.html#instagram">Instagram</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Kontak</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> Cisantana, Cigugur</li>
+          <li><i class="fa-solid fa-phone"></i> +62 8xx-xxxx-xxxx</li>
+          <li><i class="fa-solid fa-envelope"></i> pkk.cisantana@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="year"></span> PKK Desa Cisantana, Kuningan. All rights reserved.</p>
+        <p class="footer-made">Dibuat dengan <i class="fa-solid fa-heart"></i> untuk Cisantana</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="berita.js"></script>
+</body>
+</html>

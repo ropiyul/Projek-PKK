@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website resmi PKK Desa Cisantana, Kecamatan Cigugur, Kabupaten Kuningan. Informasi program, kegiatan, dan struktur organisasi PKK.">
+  <title>PKK Desa Cisantana - Kuningan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#beranda" aria-label="Beranda PKK Cisantana">
+        <span class="brand-emblem"><i class="fa-solid fa-seedling"></i></span>
+        <span class="brand-text">
+          <strong>PKK Cisantana</strong>
+          <small>Desa Cisantana &middot; Kuningan</small>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link" href="#beranda">Beranda</a></li>
+        <li><a class="nav-link" href="#tentang">Tentang</a></li>
+        <li><a class="nav-link" href="#program">Program</a></li>
+        <li><a class="nav-link" href="#struktur">Struktur</a></li>
+        <li><a class="nav-link" href="#kegiatan">Kegiatan</a></li>
+        <li><a class="nav-link" href="berita.html">Berita</a></li>
+        <li><a class="nav-link nav-admin" href="admin.html" title="Login Admin"><i class="fa-solid fa-lock"></i> Admin</a></li>
+        <li><a class="nav-link nav-cta" href="#kontak">Hubungi Kami</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="beranda">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-a"></div>
+      <div class="hero-orb hero-orb-b"></div>
+      <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,64 C180,120 360,120 540,96 C720,72 900,10 1080,16 C1260,22 1380,64 1440,80 L1440,120 L0,120 Z" fill="#f7faf8"/>
+      </svg>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span>Pemberdayaan Kesejahteraan Keluarga</p>
+        <h1 class="hero-title">Membangun Keluarga <span class="text-accent">Sejahtera</span>, Desa <span class="text-accent">Berdaya</span></h1>
+        <p class="hero-lead">Bersama PKK Desa Cisantana, Kecamatan Cigugur, Kabupaten Kuningan &mdash; mewujudkan keluarga yang sehat, cerdas, dan mandiri melalui gotong royong dan pemberdayaan masyarakat.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#program"><i class="fa-solid fa-compass"></i> Lihat Program</a>
+          <a class="btn btn-ghost" href="#tentang"><i class="fa-solid fa-circle-play"></i> Tentang Kami</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num" data-count="10">0</span>
+            <span class="stat-label">Program Pokok</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="45">0</span>
+            <span class="stat-label">Kader Aktif</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="120">0</span>
+            <span class="stat-label">KK Terjangkau</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <div class="hero-badge"><i class="fa-solid fa-leaf"></i> PKK Cisantana</div>
+            <p class="hero-card-motto">"Gotong Royong, Maju Bersama"</p>
+          </div>
+          <div class="hero-illustration">
+            <div class="illus-circle illus-circle-main">
+              <i class="fa-solid fa-people-roof"></i>
+            </div>
+            <div class="illus-float illus-float-1"><i class="fa-solid fa-heart-pulse"></i><span>Sehat</span></div>
+            <div class="illus-float illus-float-2"><i class="fa-solid fa-graduation-cap"></i><span>Cerdas</span></div>
+            <div class="illus-float illus-float-3"><i class="fa-solid fa-hand-holding-heart"></i><span>Sejahtera</span></div>
+            <div class="illus-float illus-float-4"><i class="fa-solid fa-seedling"></i><span>Mandiri</span></div>
+          </div>
+          <div class="hero-card-bottom">
+            <div class="hero-card-loc"><i class="fa-solid fa-location-dot"></i> Cisantana, Cigugur, Kuningan</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- TENTANG -->
+  <section class="section section-about" id="tentang">
+    <div class="container about-grid">
+      <div class="about-visual reveal">
+        <div class="about-photo">
+          <div class="about-photo-inner">
+            <div class="about-pattern"></div>
+            <div class="about-icon-stack">
+              <div class="about-icon-big"><i class="fa-solid fa-handshake-angle"></i></div>
+              <p class="about-photo-caption">Bersama Membangun Desa</p>
+            </div>
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-num">PKK</span>
+            <span class="about-badge-text">Desa<br>Cisantana</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span>Tentang Kami</p>
+        <h2 class="section-title">Penggerak Kesejahteraan <span class="text-accent">Keluarga</span> di Cisantana</h2>
+        <p class="section-lead">PKK (Pemberdayaan Kesejahteraan Keluarga) Desa Cisantana adalah gerakan pemberdayaan masyarakat yang berfokus pada peningkatan kualitas hidup keluarga melalui 10 Program Pokok PKK.</p>
+        <p class="about-text">Berlokasi di kaki Gunung Ciremai, Kecamatan Cigugur, Kabupaten Kuningan, kami berkomitmen menjadi mitra pemerintah desa dalam mewujudkan keluarga yang beriman, sehat, sejahtera, maju, dan mandiri.</p>
+        <div class="about-points">
+          <div class="about-point">
+            <div class="about-point-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <div>
+              <h4>Visi</h4>
+              <p>Terwujudnya keluarga yang beriman dan bertakwa, sehat, sejahtera, maju dan mandiri serta kesetaraan dan keadilan gender.</p>
+            </div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon"><i class="fa-solid fa-rocket"></i></div>
+            <div>
+              <h4>Misi</h4>
+              <p>Meningkatkan pembentukan karakter keluarga melalui penghayatan nilai Pancasila dan gotong royong.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAM 10 POKOK -->
+  <section class="section section-program" id="program">
+    <div class="container">
+      <div class="section-head section-head-center reveal">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Program Pokok<span class="eyebrow-line"></span></p>
+        <h2 class="section-title">10 Program Pokok <span class="text-accent">PKK</span></h2>
+        <p class="section-lead">Sepuluh bidang utama yang menjadi landasan gerak PKK Desa Cisantana dalam memberdayakan keluarga.</p>
+      </div>
+      <div class="program-grid">
+        <div class="program-card reveal">
+          <div class="program-icon"><i class="fa-solid fa-hands-praying"></i></div>
+          <span class="program-num">01</span>
+          <h3>Penghayatan &amp; Pengamalan Pancasila</h3>
+          <p>Menumbuhkan nilai-nilai luhur Pancasila dalam kehidupan keluarga sehari-hari.</p>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon"><i class="fa-solid fa-people-group"></i></div>
+          <span class="program-num">02</span>
+          <h3>Gotong Royong</h3>
+          <p>Mempererat kebersamaan dan kerja sama warga dalam membangun desa.</p>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon"><i class="fa-solid fa-bowl-food"></i></div>
+          <span class="program-num">03</span>
+          <h3>Pangan</h3>
+          <p>Mendorong ketahanan pangan keluarga melalui pemanfaatan pekarangan.</p>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon"><i class="fa-solid fa-shirt"></i></div>
+          <span class="program-num">04</span>
+          <h3>Sandang</h3>
+          <p>Meningkatkan keterampilan keluarga dalam bidang sandang dan kerajinan.</p>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon"><i class="fa-solid fa-house-chimney-medical"></i></div>
+          <span class="program-num">05</span>
+          <h3>Perumahan &amp; Tatalaksana Rumah Tangga</h3>
+          <p>Mewujudkan rumah sehat, bersih, dan tertata dengan baik.</p>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+          <span class="program-num">06</span>
+          <h3>Pendidikan &amp; Keterampilan</h3>
+          <p>Meningkatkan pengetahuan dan keterampilan anggota keluarga.</p>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+          <span class="program-num">07</span>
+          <h3>Kesehatan</h3>
+          <p>Mewujudkan keluarga sehat melalui Posyandu, PHBS, dan layanan kesehatan.</p>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon"><i class="fa-solid fa-leaf"></i></div>
+          <span class="program-num">08</span>
+          <h3>Kelestarian Lingkungan Hidup</h3>
+          <p>Menjaga kebersihan dan kelestarian lingkungan desa Cisantana.</p>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon"><i class="fa-solid fa-coins"></i></div>
+          <span class="program-num">09</span>
+          <h3>Perencanaan Sehat</h3>
+          <p>Mendukung perencanaan keluarga yang sehat dan sejahtera.</p>
+        </div>
+        <div class="program-card reveal">
+          <div class="program-icon"><i class="fa-solid fa-shield-heart"></i></div>
+          <span class="program-num">10</span>
+          <h3>Kesehatan &amp; Keamanan</h3>
+          <p>Menciptakan lingkungan keluarga yang aman, nyaman, dan harmonis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- STRUKTUR ORGANISASI -->
+  <section class="section section-struktur" id="struktur">
+    <div class="container">
+      <div class="section-head section-head-center reveal">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Struktur Organisasi<span class="eyebrow-line"></span></p>
+        <h2 class="section-title">Pengurus PKK <span class="text-accent">Cisantana</span></h2>
+        <p class="section-lead">Susunan penggerak PKK Desa Cisantana periode berjalan, siap melayani masyarakat.</p>
+      </div>
+      <div class="struktur-featured reveal">
+        <div class="pengurus-card pengurus-card-main">
+          <div class="pengurus-avatar"><i class="fa-solid fa-user-tie"></i></div>
+          <div class="pengurus-info">
+            <span class="pengurus-role">Ketua TP PKK</span>
+            <h3 class="pengurus-name">Ibu Ketua PKK Desa Cisantana</h3>
+            <p class="pengurus-desc">Penanggung jawab dan penggerak utama kegiatan PKK Desa Cisantana.</p>
+          </div>
+        </div>
+      </div>
+      <div class="struktur-grid" id="strukturGrid">
+        <div class="pengurus-card reveal">
+          <div class="pengurus-avatar pengurus-avatar-sm"><i class="fa-solid fa-user"></i></div>
+          <span class="pengurus-role">Wakil Ketua</span>
+          <h3 class="pengurus-name">Ibu Wakil Ketua</h3>
+        </div>
+        <div class="pengurus-card reveal">
+          <div class="pengurus-avatar pengurus-avatar-sm"><i class="fa-solid fa-user-pen"></i></div>
+          <span class="pengurus-role">Sekretaris</span>
+          <h3 class="pengurus-name">Ibu Sekretaris</h3>
+        </div>
+        <div class="pengurus-card reveal">
+          <div class="pengurus-avatar pengurus-avatar-sm"><i class="fa-solid fa-coins"></i></div>
+          <span class="pengurus-role">Bendahara</span>
+          <h3 class="pengurus-name">Ibu Bendahara</h3>
+        </div>
+        <div class="pengurus-card reveal">
+          <div class="pengurus-avatar pengurus-avatar-sm"><i class="fa-solid fa-heart-pulse"></i></div>
+          <span class="pengurus-role">Pokja I</span>
+          <h3 class="pengurus-name">Ketua Pokja I</h3>
+        </div>
+        <div class="pengurus-card reveal">
+          <div class="pengurus-avatar pengurus-avatar-sm"><i class="fa-solid fa-book-open"></i></div>
+          <span class="pengurus-role">Pokja II</span>
+          <h3 class="pengurus-name">Ketua Pokja II</h3>
+        </div>
+        <div class="pengurus-card reveal">
+          <div class="pengurus-avatar pengurus-avatar-sm"><i class="fa-solid fa-bowl-food"></i></div>
+          <span class="pengurus-role">Pokja III</span>
+          <h3 class="pengurus-name">Ketua Pokja III</h3>
+        </div>
+        <div class="pengurus-card reveal">
+          <div class="pengurus-avatar pengurus-avatar-sm"><i class="fa-solid fa-notes-medical"></i></div>
+          <span class="pengurus-role">Pokja IV</span>
+          <h3 class="pengurus-name">Ketua Pokja IV</h3>
+        </div>
+      </div>
+      <p class="struktur-note reveal"><i class="fa-solid fa-circle-info"></i> Nama pengurus dapat diperbarui melalui Google Spreadsheet (atur <code>CONFIG.PENGURUS_CSV_URL</code> di <code>script.js</code>).</p>
+    </div>
+  </section>
+
+  <!-- KEGIATAN -->
+  <section class="section section-kegiatan" id="kegiatan">
+    <div class="container">
+      <div class="section-head-row reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>Kegiatan Terbaru</p>
+          <h2 class="section-title">Kegiatan &amp; <span class="text-accent">Agenda</span> PKK</h2>
+          <p class="section-lead">Dokumentasi dan agenda kegiatan PKK Desa Cisantana. Data dapat dimuat otomatis dari Google Spreadsheet.</p>
+        </div>
+        <div class="kegiatan-filter">
+          <button class="filter-btn active" data-filter="semua">Semua</button>
+          <button class="filter-btn" data-filter="kesehatan">Kesehatan</button>
+          <button class="filter-btn" data-filter="lingkungan">Lingkungan</button>
+          <button class="filter-btn" data-filter="ekonomi">Ekonomi</button>
+        </div>
+      </div>
+      <div class="kegiatan-grid" id="kegiatanGrid"></div>
+      <div class="kegiatan-empty" id="kegiatanEmpty" style="display:none;">
+        <i class="fa-regular fa-calendar-xmark"></i>
+        <p>Belum ada kegiatan untuk kategori ini.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section class="section section-kontak" id="kontak">
+    <div class="container kontak-grid">
+      <div class="kontak-info reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span>Hubungi Kami</p>
+        <h2 class="section-title">Mari Bersama Membangun <span class="text-accent">Cisantana</span></h2>
+        <p class="section-lead">Punya pertanyaan, saran, atau ingin bergabung dalam kegiatan PKK? Silakan hubungi kami.</p>
+        <ul class="kontak-list">
+          <li class="kontak-item">
+            <div class="kontak-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <strong>Alamat</strong>
+              <p>Desa Cisantana, Kec. Cigugur, Kab. Kuningan, Jawa Barat 45552</p>
+            </div>
+          </li>
+          <li class="kontak-item">
+            <div class="kontak-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <strong>Telepon / WhatsApp</strong>
+              <p>+62 8xx-xxxx-xxxx</p>
+            </div>
+          </li>
+          <li class="kontak-item">
+            <div class="kontak-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <strong>Email</strong>
+              <p>pkk.cisantana@gmail.com</p>
+            </div>
+          </li>
+          <li class="kontak-item">
+            <div class="kontak-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <strong>Jam Layanan</strong>
+              <p>Senin - Jumat, 08.00 - 14.00 WIB</p>
+            </div>
+          </li>
+        </ul>
+        <div class="kontak-socials">
+          <a class="social-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a class="social-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a class="social-btn" href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a class="social-btn" href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="kontak-form-wrap reveal">
+        <form class="kontak-form" id="kontakForm">
+          <h3>Kirim Pesan</h3>
+          <p class="form-sub">Pesan Anda akan dikirim dan dapat disimpan ke Google Spreadsheet.</p>
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+          </div>
+          <div class="form-group">
+            <label for="telepon">No. HP / WhatsApp</label>
+            <input type="tel" id="telepon" name="telepon" placeholder="08xxxxxxxxxx">
+          </div>
+          <div class="form-group">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+            <i class="fa-solid fa-paper-plane"></i> Kirim Pesan
+          </button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark">
+          <span class="brand-emblem"><i class="fa-solid fa-seedling"></i></span>
+          <div>
+            <strong>PKK Desa Cisantana</strong>
+            <p>Kec. Cigugur, Kab. Kuningan, Jawa Barat</p>
+          </div>
+        </div>
+        <p class="footer-tagline">Bersama memberdayakan keluarga untuk desa yang sejahtera, sehat, dan mandiri.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Tautan</h4>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#program">Program</a></li>
+          <li><a href="#kegiatan">Kegiatan</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Program</h4>
+        <ul>
+          <li><a href="#program">Kesehatan</a></li>
+          <li><a href="#program">Pangan</a></li>
+          <li><a href="#program">Pendidikan</a></li>
+          <li><a href="#program">Lingkungan</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Kontak</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> Cisantana, Cigugur</li>
+          <li><i class="fa-solid fa-phone"></i> +62 8xx-xxxx-xxxx</li>
+          <li><i class="fa-solid fa-envelope"></i> pkk.cisantana@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="year"></span> PKK Desa Cisantana, Kuningan. All rights reserved.</p>
+        <p class="footer-made">Dibuat dengan <i class="fa-solid fa-heart"></i> untuk Cisantana</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>

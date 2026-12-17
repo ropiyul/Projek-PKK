@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin PKK Desa Cisantana - kelola berita, program kerja, dan transparansi keuangan.">
+  <title>Admin - PKK Desa Cisantana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-body">
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Beranda PKK Cisantana">
+        <span class="brand-emblem"><i class="fa-solid fa-seedling"></i></span>
+        <span class="brand-text">
+          <strong>PKK Cisantana</strong>
+          <small>Panel Admin</small>
+        </span>
+      </a>
+      <div class="admin-nav-right">
+        <a class="nav-link" href="berita.html"><i class="fa-regular fa-newspaper"></i> Lihat Berita</a>
+        <button class="btn btn-ghost btn-sm" id="logoutBtn" style="display:none;"><i class="fa-solid fa-right-from-bracket"></i> Keluar</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="admin-main">
+    <div class="container">
+
+      <!-- LOGIN -->
+      <section class="admin-card admin-login" id="loginSection">
+        <div class="admin-login-inner">
+          <div class="admin-login-icon"><i class="fa-solid fa-lock"></i></div>
+          <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Admin<span class="eyebrow-line"></span></p>
+          <h1 class="admin-title">Masuk ke Panel Admin</h1>
+          <p class="admin-sub">Kelola berita, program kerja, dan transparansi keuangan PKK Cisantana.</p>
+          <form id="loginForm" class="admin-form">
+            <div class="form-group">
+              <label for="adminUser">Nama Pengguna</label>
+              <input type="text" id="adminUser" autocomplete="username" placeholder="Masukkan username" required>
+            </div>
+            <div class="form-group">
+              <label for="adminPass">Kata Sandi</label>
+              <input type="password" id="adminPass" autocomplete="current-password" placeholder="Masukkan kata sandi" required>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block"><i class="fa-solid fa-right-to-bracket"></i> Masuk</button>
+            <p class="form-status" id="loginStatus" aria-live="polite"></p>
+          </form>
+          <p class="admin-note"><i class="fa-solid fa-circle-info"></i> Kredensial diatur di <code>admin.js</code> (dan validasi utama di Google Apps Script).</p>
+        </div>
+      </section>
+
+      <!-- DASHBOARD -->
+      <section id="dashboardSection" style="display:none;">
+        <div class="admin-header">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>Dashboard</p>
+            <h1 class="admin-title">Kelola Konten Website</h1>
+            <p class="admin-sub">Tambahkan berita, program kerja, atau transparansi keuangan. Data tersimpan ke Google Spreadsheet.</p>
+          </div>
+          <div class="admin-header-badge">
+            <i class="fa-solid fa-circle-check"></i> Terhubung ke Spreadsheet
+          </div>
+        </div>
+
+        <div class="admin-tabs">
+          <button class="admin-tab active" data-tab="tabBerita"><i class="fa-regular fa-newspaper"></i> Berita / Program</button>
+          <button class="admin-tab" data-tab="tabKeuangan"><i class="fa-solid fa-file-invoice-dollar"></i> Transparansi Keuangan</button>
+          <button class="admin-tab" data-tab="tabInstagram"><i class="fa-brands fa-instagram"></i> Instagram</button>
+        </div>
+
+        <!-- TAB: BERITA -->
+        <div class="admin-card admin-tab-panel" id="tabBerita">
+          <div class="admin-card-head">
+            <h2><i class="fa-regular fa-pen-to-square"></i> Tambah Berita / Program Kerja</h2>
+            <p>Postingan akan muncul di halaman Berita.</p>
+          </div>
+          <form id="formBerita" class="admin-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="beritaTanggal">Tanggal</label>
+                <input type="date" id="beritaTanggal" name="tanggal" required>
+              </div>
+              <div class="form-group">
+                <label for="beritaKategori">Kategori</label>
+                <select id="beritaKategori" name="kategori" required>
+                  <option value="berita">Berita</option>
+                  <option value="program-kerja">Program Kerja</option>
+                  <option value="transparansi">Transparansi</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="beritaJudul">Judul</label>
+              <input type="text" id="beritaJudul" name="judul" placeholder="Judul berita / program" required>
+            </div>
+            <div class="form-group">
+              <label for="beritaIsi">Isi / Deskripsi</label>
+              <textarea id="beritaIsi" name="isi" rows="5" placeholder="Tulis isi berita atau deskripsi program kerja..." required></textarea>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="beritaGambar">URL Gambar (opsional)</label>
+                <input type="url" id="beritaGambar" name="gambar" placeholder="https://...">
+              </div>
+              <div class="form-group">
+                <label for="beritaSumber">Link Instagram / Sumber (opsional)</label>
+                <input type="url" id="beritaSumber" name="sumber" placeholder="https://www.instagram.com/p/...">
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="btnSimpanBerita"><i class="fa-solid fa-paper-plane"></i> Publikasikan</button>
+              <button type="button" class="btn btn-ghost" id="btnBukaIG"><i class="fa-brands fa-instagram"></i> Buka Instagram</button>
+            </div>
+            <p class="form-status" id="statusBerita" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <!-- TAB: KEUANGAN -->
+        <div class="admin-card admin-tab-panel" id="tabKeuangan" style="display:none;">
+          <div class="admin-card-head">
+            <h2><i class="fa-solid fa-file-invoice-dollar"></i> Tambah Data Transparansi Keuangan</h2>
+            <p>Catat pemasukan/pengeluaran agar tampil di halaman Transparansi.</p>
+          </div>
+          <form id="formKeuangan" class="admin-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="keuTanggal">Tanggal</label>
+                <input type="date" id="keuTanggal" name="tanggal" required>
+              </div>
+              <div class="form-group">
+                <label for="keuJenis">Jenis</label>
+                <select id="keuJenis" name="jenis" required>
+                  <option value="pemasukan">Pemasukan</option>
+                  <option value="pengeluaran">Pengeluaran</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="keuUraian">Uraian</label>
+              <input type="text" id="keuUraian" name="uraian" placeholder="Contoh: Iuran anggota bulan Juni" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="keuJumlah">Jumlah (Rp)</label>
+                <input type="number" id="keuJumlah" name="jumlah" min="0" step="1" placeholder="contoh: 150000" required>
+              </div>
+              <div class="form-group">
+                <label for="keuKeterangan">Keterangan</label>
+                <input type="text" id="keuKeterangan" name="keterangan" placeholder="Catatan (opsional)">
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="btnSimpanKeuangan"><i class="fa-solid fa-floppy-disk"></i> Simpan Data</button>
+            </div>
+            <p class="form-status" id="statusKeuangan" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <!-- TAB: INSTAGRAM -->
+        <div class="admin-card admin-tab-panel" id="tabInstagram" style="display:none;">
+          <div class="admin-card-head">
+            <h2><i class="fa-brands fa-instagram"></i> Integrasi Instagram</h2>
+            <p>Hubungkan Instagram agar posting otomatis tampil di website.</p>
+          </div>
+          <div class="ig-guide">
+            <div class="ig-guide-card">
+              <div class="ig-guide-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <div>
+                <h3>Opsi A — Otomatis (disarankan)</h3>
+                <p>Gunakan <strong>Zapier</strong> atau <strong>Make</strong> untuk menyalin posting Instagram baru ke Google Sheet <code>Berita</code> secara otomatis. Website ini membaca sheet tersebut, jadi posting IG langsung muncul di halaman Berita.</p>
+                <ol class="ig-steps">
+                  <li>Buat Zap: trigger <em>Instagram for Business &rarr; New Media Posted</em>.</li>
+                  <li>Action: <em>Google Sheets &rarr; Create Spreadsheet Row</em>.</li>
+                  <li>Pilih sheet <code>Berita</code>, lalu mapping: <code>tanggal</code>=timestamp, <code>judul</code>=caption, <code>kategori</code>=berita, <code>isi</code>=caption, <code>gambar</code>=media URL, <code>sumber</code>=permalink.</li>
+                  <li>Aktifkan Zap. Selesai — setiap upload IG otomatis masuk ke website.</li>
+                </ol>
+              </div>
+            </div>
+            <div class="ig-guide-card">
+              <div class="ig-guide-icon"><i class="fa-solid fa-table-cells"></i></div>
+              <div>
+                <h3>Opsi B — Tampilkan feed IG (embed)</h3>
+                <p>Gunakan <strong>LightWidget</strong> atau <strong>SnapWidget</strong> untuk menampilkan grid posting IG di halaman Berita.</p>
+                <ol class="ig-steps">
+                  <li>Buat widget di lightwidget.com / snapwidget.com dan hubungkan akun IG.</li>
+                  <li>Salin URL embed (src iframe).</li>
+                  <li>Tempel ke <code>CONFIG.IG_EMBED_URL</code> di <code>berita.js</code>.</li>
+                </ol>
+              </div>
+            </div>
+            <div class="ig-guide-card">
+              <div class="ig-guide-icon"><i class="fa-solid fa-link"></i></div>
+              <div>
+                <h3>Opsi C — Manual cepat dari Admin</h3>
+                <p>Saat posting di Instagram, salin link postingnya lalu tambahkan lewat form <strong>Berita / Program</strong> dan isi kolom "Link Instagram". Ini cara tercepat tanpa layanan tambahan.</p>
+                <a class="btn btn-primary" href="https://www.instagram.com/" target="_blank" rel="noopener" style="margin-top:12px;"><i class="fa-brands fa-instagram"></i> Buka Instagram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer footer-compact">
+    <div class="container footer-bottom-inner">
+      <p>&copy; <span id="year"></span> PKK Desa Cisantana, Kuningan.</p>
+      <p><a href="index.html" style="color:#b7d0c5;">Kembali ke Beranda</a></p>
+    </div>
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>
