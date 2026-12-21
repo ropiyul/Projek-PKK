@@ -161,45 +161,45 @@
           </form>
         </div>
 
-        <!-- TAB: INSTAGRAM -->
-        <div class="admin-card admin-tab-panel" id="tabInstagram" style="display:none;">
-          <div class="admin-card-head">
-            <h2><i class="fa-brands fa-instagram"></i> Integrasi Instagram</h2>
-            <p>Hubungkan Instagram agar posting otomatis tampil di website.</p>
-          </div>
-          <div class="ig-guide">
-            <div class="ig-guide-card">
-              <div class="ig-guide-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
-              <div>
-                <h3>Opsi A — Otomatis (disarankan)</h3>
-                <p>Gunakan <strong>Zapier</strong> atau <strong>Make</strong> untuk menyalin posting Instagram baru ke Google Sheet <code>Berita</code> secara otomatis. Website ini membaca sheet tersebut, jadi posting IG langsung muncul di halaman Berita.</p>
-                <ol class="ig-steps">
-                  <li>Buat Zap: trigger <em>Instagram for Business &rarr; New Media Posted</em>.</li>
-                  <li>Action: <em>Google Sheets &rarr; Create Spreadsheet Row</em>.</li>
-                  <li>Pilih sheet <code>Berita</code>, lalu mapping: <code>tanggal</code>=timestamp, <code>judul</code>=caption, <code>kategori</code>=berita, <code>isi</code>=caption, <code>gambar</code>=media URL, <code>sumber</code>=permalink.</li>
-                  <li>Aktifkan Zap. Selesai — setiap upload IG otomatis masuk ke website.</li>
-                </ol>
-              </div>
-            </div>
-            <div class="ig-guide-card">
-              <div class="ig-guide-icon"><i class="fa-solid fa-table-cells"></i></div>
-              <div>
-                <h3>Opsi B — Tampilkan feed IG (embed)</h3>
-                <p>Gunakan <strong>LightWidget</strong> atau <strong>SnapWidget</strong> untuk menampilkan grid posting IG di halaman Berita.</p>
-                <ol class="ig-steps">
-                  <li>Buat widget di lightwidget.com / snapwidget.com dan hubungkan akun IG.</li>
-                  <li>Salin URL embed (src iframe).</li>
-                  <li>Tempel ke <code>CONFIG.IG_EMBED_URL</code> di <code>berita.js</code>.</li>
-                </ol>
-              </div>
-            </div>
-            <div class="ig-guide-card">
-              <div class="ig-guide-icon"><i class="fa-solid fa-link"></i></div>
-              <div>
-                <h3>Opsi C — Manual cepat dari Admin</h3>
-                <p>Saat posting di Instagram, salin link postingnya lalu tambahkan lewat form <strong>Berita / Program</strong> dan isi kolom "Link Instagram". Ini cara tercepat tanpa layanan tambahan.</p>
-                <a class="btn btn-primary" href="https://www.instagram.com/" target="_blank" rel="noopener" style="margin-top:12px;"><i class="fa-brands fa-instagram"></i> Buka Instagram</a>
-              </div>
+        // <!-- TAB: INSTAGRAM -->
+        // <div class="admin-card admin-tab-panel" id="tabInstagram" style="display:none;">
+        //   <div class="admin-card-head">
+        //     <h2><i class="fa-brands fa-instagram"></i> Integrasi Instagram</h2>
+        //     <p>Hubungkan Instagram agar posting otomatis tampil di website.</p>
+        //   </div>
+        //   <div class="ig-guide">
+        //     <div class="ig-guide-card">
+        //       <div class="ig-guide-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+        //       <div>
+        //         <h3>Opsi A — Otomatis (disarankan)</h3>
+        //         <p>Gunakan <strong>Zapier</strong> atau <strong>Make</strong> untuk menyalin posting Instagram baru ke Google Sheet <code>Berita</code> secara otomatis. Website ini membaca sheet tersebut, jadi posting IG langsung muncul di halaman Berita.</p>
+        //         <ol class="ig-steps">
+        //           <li>Buat Zap: trigger <em>Instagram for Business &rarr; New Media Posted</em>.</li>
+        //           <li>Action: <em>Google Sheets &rarr; Create Spreadsheet Row</em>.</li>
+        //           <li>Pilih sheet <code>Berita</code>, lalu mapping: <code>tanggal</code>=timestamp, <code>judul</code>=caption, <code>kategori</code>=berita, <code>isi</code>=caption, <code>gambar</code>=media URL, <code>sumber</code>=permalink.</li>
+        //           <li>Aktifkan Zap. Selesai — setiap upload IG otomatis masuk ke website.</li>
+        //         </ol>
+        //       </div>
+        //     </div>
+        //     <div class="ig-guide-card">
+        //       <div class="ig-guide-icon"><i class="fa-solid fa-table-cells"></i></div>
+        //       <div>
+        //         <h3>Opsi B — Tampilkan feed IG (embed)</h3>
+        //         <p>Gunakan <strong>LightWidget</strong> atau <strong>SnapWidget</strong> untuk menampilkan grid posting IG di halaman Berita.</p>
+        //         <ol class="ig-steps">
+        //           <li>Buat widget di lightwidget.com / snapwidget.com dan hubungkan akun IG.</li>
+        //           <li>Salin URL embed (src iframe).</li>
+        //           <li>Tempel ke <code>CONFIG.IG_EMBED_URL</code> di <code>berita.js</code>.</li>
+        //         </ol>
+        //       </div>
+        //     </div>
+        //     <div class="ig-guide-card">
+        //       <div class="ig-guide-icon"><i class="fa-solid fa-link"></i></div>
+        //       <div>
+        //         <h3>Opsi C — Manual cepat dari Admin</h3>
+        //         <p>Saat posting di Instagram, salin link postingnya lalu tambahkan lewat form <strong>Berita / Program</strong> dan isi kolom "Link Instagram". Ini cara tercepat tanpa layanan tambahan.</p>
+        //         <a class="btn btn-primary" href="https://www.instagram.com/" target="_blank" rel="noopener" style="margin-top:12px;"><i class="fa-brands fa-instagram"></i> Buka Instagram</a>
+        //       </div>
             </div>
           </div>
         </div>
